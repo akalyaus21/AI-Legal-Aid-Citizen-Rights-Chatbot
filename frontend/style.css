@@ -1,0 +1,221 @@
+/* ========================= */
+/* WELCOME PAGE */
+/* ========================= */
+
+.welcome-page{
+height:100vh;
+background: linear-gradient(135deg,#141e30,#243b55);
+display:flex;
+justify-content:center;
+align-items:center;
+font-family: Arial, sans-serif;
+color:white;
+}
+
+.welcome-card{
+background: rgba(255,255,255,0.1);
+backdrop-filter: blur(10px);
+padding:50px;
+border-radius:15px;
+text-align:center;
+width:350px;
+box-shadow:0px 0px 20px rgba(0,0,0,0.4);
+}
+
+.welcome-card h1{
+font-size:36px;
+margin-bottom:10px;
+}
+
+.welcome-card h2{
+color:#4be0c3;
+margin-bottom:20px;
+}
+
+.tap-text{
+margin-top:20px;
+font-size:14px;
+opacity:0.8;
+}
+
+.start-btn{
+margin-top:30px;
+padding:12px 25px;
+background:#4be0c3;
+color:black;
+border-radius:25px;
+cursor:pointer;
+font-weight:bold;
+transition:0.3s;
+}
+
+.start-btn:hover{
+background:#2dd4bf;
+transform:scale(1.05);
+}
+
+
+/* ========================= */
+/* CHATBOT PAGE DESIGN */
+/* ========================= */
+
+body{
+margin:0;
+font-family: Arial, Helvetica, sans-serif;
+background: linear-gradient(135deg,#0f172a,#1e293b);
+color:white;
+}
+
+
+/* MAIN LAYOUT */
+
+.main-container{
+width:70%;
+max-width:900px;
+margin:auto;
+margin-top:40px;
+text-align:center;
+}
+
+.main-container h1{
+margin-bottom:5px;
+}
+
+.subtitle{
+color:#94a3b8;
+margin-bottom:20px;
+}
+
+
+/* CHAT AREA */
+
+#chatbox{
+background:white;
+height:400px;
+overflow-y:auto;
+border-radius:10px;
+padding:20px;
+margin-top:20px;
+box-shadow:0px 0px 10px rgba(0,0,0,0.1);
+color:black;
+}
+
+
+/* MESSAGE BUBBLES */
+
+.user{
+background:#2563eb;
+color:white;
+padding:10px 15px;
+border-radius:15px;
+margin:10px 0;
+width:fit-content;
+margin-left:auto;
+max-width:70%;
+}
+
+.bot{
+background:#f1f5f9;
+color:black;
+padding:10px 15px;
+border-radius:15px;
+margin:10px 0;
+width:fit-content;
+max-width:70%;
+}
+
+
+/* INPUT SECTION */
+
+.input-section{
+display:flex;
+gap:10px;
+justify-content:center;
+margin-top:15px;
+}
+
+
+/* INPUT FIELD */
+
+#userInput{
+flex:1;
+padding:12px;
+border-radius:25px;
+border:none;
+font-size:15px;
+outline:none;
+}
+
+
+/* BUTTONS */
+
+button{
+padding:10px 16px;
+border:none;
+border-radius:25px;
+background:#4be0c3;
+color:black;
+font-weight:bold;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+background:#2dd4bf;
+transform:scale(1.05);
+}
+
+
+/* ========================= */
+/* DARK MODE */
+/* ========================= */
+
+.dark-mode{
+background:#0f172a;
+color:white;
+}
+
+.dark-mode #chatbox{
+background:#020c2c;
+color:white;
+border:1px solid #334155;
+}
+
+.dark-mode #userInput{
+background:#1e293b;
+color:white;
+border:1px solid #475569;
+}
+
+.dark-mode .bot{
+background:#334155;
+color:white;
+}
+
+.dark-mode .user{
+background:#3b82f6;
+color:white;
+}
+
+.dark-mode button{
+background:#38bdf8;
+color:black;
+}
+
+
+/* ========================= */
+/* MODE BUTTON */
+/* ========================= */
+
+.mode-btn{
+position:fixed;
+top:20px;
+right:20px;
+padding:8px 14px;
+border:none;
+border-radius:8px;
+cursor:pointer;
+font-size:18px;
+background:#38bdf8;
+color:black;
+}

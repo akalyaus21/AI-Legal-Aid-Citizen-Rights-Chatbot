@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>AI Legal Aid Chatbot</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="welcome-page">
+
+<div class="welcome-card">
+
+<h1>⚖️ AI Legal Aid</h1>
+
+<h2>Your Legal Assistant</h2>
+
+<p>Ask questions about citizen rights and legal procedures.</p>
+
+<p class="tap-text">Tap anywhere or press Enter to begin</p>
+
+<div class="start-btn" onclick="startChat()">Start</div>
+
+</div>
+
+<script>
+
+function startChat(){
+window.location.href="/chat";
+}
+
+document.addEventListener("keypress", function(){
+window.location.href="/chat";
+});
+
+</script>
+
+</body>
+
+</html>
